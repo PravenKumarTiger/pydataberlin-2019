@@ -1,0 +1,23 @@
+artifact_path: /mnt/c/Users/pravenkumar.senk/Desktop/mlflow/pydataberlin-2019/mlruns/1/models/m-497ec4a7cba441c8b0a6e520bcda7826/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.10.20
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.7.2
+    skops_trusted_types: null
+mlflow_version: 3.15.1
+model_id: m-497ec4a7cba441c8b0a6e520bcda7826
+model_size_bytes: 11349
+model_uuid: m-497ec4a7cba441c8b0a6e520bcda7826
+prompts: null
+run_id: 949567229a794dde9bdfb03ea2d663d5
+utc_time_created: '2026-08-13 10:10:18.162626'
